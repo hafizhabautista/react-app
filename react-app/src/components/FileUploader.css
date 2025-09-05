@@ -1,0 +1,56 @@
+.uploader {
+  border: 2px dashed var(--border-color);
+  border-radius: 12px;
+  padding: 1.875rem 1.25rem;
+  text-align: center;
+  background: #faf5ff;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.uploader--dragging {
+  background: #f3e8ff;
+  border-color: var(--medium-purple);
+  transform: scale(1.01);
+}
+
+.uploader__label {
+  display: block;
+  cursor: pointer;
+}
+
+.uploader__text {
+  font-size: 1rem;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.uploader__browse {
+  color: var(--dark-purple);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.uploader__input {
+  display: none;
+}
+
+.uploader:hover {
+  border-color: var(--medium-purple);
+  background: #f3e8ff;
+}
+
+.uploader:hover .uploader__browse {
+  color: var(--dark-purple);
+}
+
+@media (max-width: 480px) {
+  .uploader {
+    padding: 1.5rem 1rem;
+  }
+
+  .uploader__text {
+    font-size: 0.9rem;
+  }
+}
